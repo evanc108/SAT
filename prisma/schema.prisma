@@ -1,0 +1,113 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum SessionStatus {
+  IN_PROGRESS
+  COMPLETED
+  ABANDONED
+}
+
+enum SectionStatus {
+  NOT_STARTED
+  IN_PROGRESS
+  COMPLETED
+  TIMED_OUT
+}
+
+enum SectionType {
+  READING_WRITING
+  MATH
+}
+
+enum Difficulty {
+  EASY
+  MEDIUM
+  HARD
+}
+
+model User {
+  id        String        @id @default(cuid())
+  clerkId   String        @unique
+  email     String        @unique
+  name      String?
+  createdAt DateTime      @default(now())
+  sessions  TestSession[]
+}
+
+model TestSession {
+  id                  String        @id @default(cuid())
+  userId              String
+  user                User          @relation(fields: [userId], references: [id])
+  status              SessionStatus @default(IN_PROGRESS)
+  currentSectionIndex Int           @default(0)
+  startedAt           DateTime      @default(now())
+  completedAt         DateTime?
+  sections            Section[]
+  result              Result?
+}
+
+model Section {
+  id               String             @id @default(cuid())
+  sessionId        String
+  session          TestSession        @relation(fields: [sessionId], references: [id])
+  type             SectionType
+  index            Int
+  status           SectionStatus      @default(NOT_STARTED)
+  timeLimitSeconds Int
+  startedAt        DateTime?
+  submittedAt      DateTime?
+  responses        QuestionResponse[]
+}
+
+model Question {
+  id             String             @id @default(cuid())
+  domain         String
+  rwSkill        String?
+  mathSkill      String?
+  difficulty     Difficulty
+  stem           String
+  passage        String?
+  options        Json
+  correctAnswer  String
+  explanation    String
+  avgTimeSpentMs Int?
+  responses      QuestionResponse[]
+}
+
+model QuestionResponse {
+  id               String    @id @default(cuid())
+  sectionId        String
+  section          Section   @relation(fields: [sectionId], references: [id])
+  questionId       String
+  question         Question  @relation(fields: [questionId], references: [id])
+  position         Int
+  selectedAnswer   String?
+  isCorrect        Boolean?
+  timeSpentMs      Int?
+  flaggedForReview Boolean   @default(false)
+  answeredAt       DateTime?
+
+  @@unique([sectionId, questionId])
+}
+
+model Result {
+  id             String      @id @default(cuid())
+  sessionId      String      @unique
+  session        TestSession @relation(fields: [sessionId], references: [id])
+  totalScore     Int
+  rwScore        Int
+  mathScore      Int
+  rwCorrect      Int
+  rwTotal        Int
+  mathCorrect    Int
+  mathTotal      Int
+  skillBreakdown Json
+  timeAnalysis   Json
+  computedAt     DateTime    @default(now())
+}

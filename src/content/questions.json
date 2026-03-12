@@ -1,0 +1,835 @@
+[
+  {
+    "id": "rw-001",
+    "domain": "Information and Ideas",
+    "rwSkill": "Central Ideas and Details",
+    "mathSkill": null,
+    "difficulty": "EASY",
+    "stem": "Which choice best states the main idea of the passage?",
+    "passage": "The monarch butterfly's annual migration from Canada and the United States to central Mexico is one of the most remarkable phenomena in the natural world. Each autumn, millions of butterflies travel up to 3,000 miles, guided by a combination of the sun's position and an internal magnetic compass. What makes this journey especially astonishing is that no individual butterfly completes a round trip — it takes three to four generations to cycle back, meaning the insects navigate routes they have never traveled before.",
+    "options": [
+      { "label": "A", "text": "Monarch butterflies are the fastest migratory insects on Earth." },
+      { "label": "B", "text": "The monarch butterfly's migration is remarkable because the insects successfully navigate an unfamiliar route across multiple generations." },
+      { "label": "C", "text": "Scientists have recently discovered that monarch butterflies use magnetic fields for navigation." },
+      { "label": "D", "text": "Monarch butterflies travel farther than any other insect during their annual migration." }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Choice B correctly identifies the central idea: the migration is astonishing because butterflies complete a multigenerational journey along routes no individual has ever traveled. Choice A is not stated in the passage. Choice C is partially true but frames it as a recent discovery, which the passage does not claim. Choice D makes a comparative claim ('farther than any other insect') not supported by the text."
+  },
+  {
+    "id": "rw-002",
+    "domain": "Information and Ideas",
+    "rwSkill": "Central Ideas and Details",
+    "mathSkill": null,
+    "difficulty": "MEDIUM",
+    "stem": "According to the passage, which of the following best describes the role of public libraries in the nineteenth century?",
+    "passage": "When the Boston Public Library opened in 1854, it embodied a radical democratic idea: that knowledge should be freely available to every citizen, regardless of wealth or social standing. Unlike the subscription libraries of the era, which charged annual fees that placed them beyond the reach of working-class families, public libraries were funded by municipal taxes and open to all. Reformers argued that an informed citizenry was essential to a functioning democracy, and the public library was their instrument for achieving it.",
+    "options": [
+      { "label": "A", "text": "A private institution that charged fees to support its operations" },
+      { "label": "B", "text": "A democratic institution designed to make knowledge accessible to all citizens" },
+      { "label": "C", "text": "A government agency primarily focused on preserving rare historical documents" },
+      { "label": "D", "text": "A subscription service that competed with private lending libraries for wealthy patrons" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The passage explicitly states that public libraries embodied the idea that 'knowledge should be freely available to every citizen' and were funded by taxes to serve all people. Choice A describes subscription libraries, not public libraries. Choice C is not mentioned in the passage. Choice D mischaracterizes the distinction — public libraries were the alternative to subscription services, not a competitor for the same clientele."
+  },
+  {
+    "id": "rw-003",
+    "domain": "Information and Ideas",
+    "rwSkill": "Command of Evidence (Textual)",
+    "mathSkill": null,
+    "difficulty": "MEDIUM",
+    "stem": "Which quotation from the passage most directly supports the claim that the author views urban green spaces as essential rather than merely decorative?",
+    "passage": "City planners have long treated parks as amenities — pleasant additions to the urban fabric, but hardly necessities. This view is increasingly difficult to sustain. Research consistently shows that proximity to green space reduces cortisol levels, lowers rates of depression, and improves cognitive function in both children and adults. In neighborhoods lacking parks, emergency room visits for stress-related conditions are measurably higher. A park is not a luxury; it is infrastructure as vital as a water main.",
+    "options": [
+      { "label": "A", "text": "'City planners have long treated parks as amenities — pleasant additions to the urban fabric, but hardly necessities.'" },
+      { "label": "B", "text": "'Research consistently shows that proximity to green space reduces cortisol levels, lowers rates of depression, and improves cognitive function.'" },
+      { "label": "C", "text": "'In neighborhoods lacking parks, emergency room visits for stress-related conditions are measurably higher.'" },
+      { "label": "D", "text": "'A park is not a luxury; it is infrastructure as vital as a water main.'" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Choice D is the author's direct evaluative claim that parks are 'infrastructure as vital as a water main' — framing them as essential, not ornamental. Choice A describes the old view the author is arguing against. Choice B presents supporting evidence but doesn't make the 'essential' claim directly. Choice C provides one piece of supporting evidence but is less direct than D's concluding assertion."
+  },
+  {
+    "id": "rw-004",
+    "domain": "Information and Ideas",
+    "rwSkill": "Command of Evidence (Quantitative)",
+    "mathSkill": null,
+    "difficulty": "HARD",
+    "stem": "A student claims that the reading intervention program described in the passage was equally effective for all grade levels. Which of the following, if true, would most directly weaken that claim?",
+    "passage": "A district-wide reading intervention program was implemented across grades 3 through 8. After one academic year, administrators reported that average reading scores improved by 11 percentage points district-wide. Program coordinators noted that implementation fidelity was highest in grades 3 and 4, where teachers received the most training hours. In grades 7 and 8, teacher participation in professional development sessions averaged only 60% of the required hours.",
+    "options": [
+      { "label": "A", "text": "The 11-point average improvement masked large variation, with grades 3–4 gaining 18 points and grades 7–8 gaining only 3 points." },
+      { "label": "B", "text": "The program was adapted from a model successfully used in a neighboring district." },
+      { "label": "C", "text": "Reading scores in grades 5 and 6 improved by exactly 11 points, matching the district average." },
+      { "label": "D", "text": "The district allocated more funding to this program than to any previous reading initiative." }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Choice A directly undermines the 'equally effective for all grade levels' claim by showing that the 11-point district average conceals dramatic differences between grade bands. Choice B provides background context but does not address effectiveness by grade level. Choice C supports consistency at the middle grades but doesn't address the disparity between lower and upper grades. Choice D addresses funding, which is irrelevant to the claim about equal effectiveness."
+  },
+  {
+    "id": "rw-005",
+    "domain": "Information and Ideas",
+    "rwSkill": "Inferences",
+    "mathSkill": null,
+    "difficulty": "EASY",
+    "stem": "Based on the passage, what can most reasonably be inferred about the relationship between deep-sea darkness and bioluminescence in fish?",
+    "passage": "Below 1,000 meters, sunlight cannot penetrate the ocean's depths, leaving an environment of perpetual darkness. Yet this zone teems with life, much of it equipped with light-producing organs called photophores. Scientists estimate that over 75% of deep-sea fish species possess some form of bioluminescence. In this lightless environment, the ability to produce one's own light confers significant survival advantages — whether for attracting prey, evading predators through counterillumination, or communicating with potential mates.",
+    "options": [
+      { "label": "A", "text": "Bioluminescence likely evolved as a response to the absence of sunlight in deep-sea environments." },
+      { "label": "B", "text": "Fish that live near the ocean's surface also rely on bioluminescence for survival." },
+      { "label": "C", "text": "Deep-sea fish produce bioluminescence more intensely than shallow-water species." },
+      { "label": "D", "text": "Scientists have fully explained all the functions of bioluminescence in deep-sea species." }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The passage establishes that the deep sea is lightless and that over 75% of fish there are bioluminescent, listing survival advantages this trait provides in that specific environment — strongly implying bioluminescence evolved in response to the absence of sunlight. Choice B is unsupported; the passage focuses on deep-sea species. Choice C makes a comparative intensity claim not found in the text. Choice D contradicts the hedging language 'scientists estimate,' which suggests ongoing study, not complete explanation."
+  },
+  {
+    "id": "rw-006",
+    "domain": "Information and Ideas",
+    "rwSkill": "Inferences",
+    "mathSkill": null,
+    "difficulty": "MEDIUM",
+    "stem": "Which inference about Ada Lovelace is best supported by the passage?",
+    "passage": "In the 1840s, Ada Lovelace translated an Italian engineer's article about Charles Babbage's proposed Analytical Engine. Her translation was accompanied by extensive notes — nearly three times the length of the original article — in which she described how the machine could be programmed using punched cards and outlined an algorithm for computing Bernoulli numbers. Lovelace also speculated that such a machine might one day compose music and process symbols beyond mere numbers, provided the relationships between those symbols followed defined rules.",
+    "options": [
+      { "label": "A", "text": "Lovelace's contributions were largely overlooked during her lifetime due to gender bias in scientific circles." },
+      { "label": "B", "text": "Lovelace understood the Analytical Engine's potential to extend beyond arithmetic into broader symbolic computation." },
+      { "label": "C", "text": "Lovelace believed the Analytical Engine would make human mathematicians obsolete." },
+      { "label": "D", "text": "Lovelace's algorithm for Bernoulli numbers was later found to contain errors." }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The passage explicitly states that Lovelace speculated the machine could compose music and process symbols beyond numbers — demonstrating she grasped its broader potential for symbolic computation. Choice A introduces the idea of gender bias, which the passage never mentions. Choice C overstates her view; the text does not say she believed the machine would replace mathematicians. Choice D regarding errors in her algorithm is not addressed in the passage."
+  },
+  {
+    "id": "rw-007",
+    "domain": "Information and Ideas",
+    "rwSkill": "Central Ideas and Details",
+    "mathSkill": null,
+    "difficulty": "HARD",
+    "stem": "The author's discussion of soil microbiomes primarily serves to illustrate which broader point?",
+    "passage": "A single teaspoon of healthy agricultural soil contains up to one billion bacteria, representing thousands of distinct species. These microbial communities regulate nutrient cycling, suppress plant pathogens, and contribute to soil structure in ways that no synthetic fertilizer can fully replicate. Yet decades of intensive monoculture farming and heavy pesticide use have dramatically reduced microbial diversity across vast swaths of American farmland. When we speak of 'depleted soil,' we are, in large part, describing a devastated ecosystem invisible to the naked eye.",
+    "options": [
+      { "label": "A", "text": "Scientific measurement of soil bacteria has become more precise in recent decades." },
+      { "label": "B", "text": "Industrial farming practices have caused hidden ecological damage that undermines long-term agricultural productivity." },
+      { "label": "C", "text": "Synthetic fertilizers are wholly ineffective at supporting crop growth." },
+      { "label": "D", "text": "Microbial diversity in soil is higher in the United States than in other agricultural regions." }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The passage uses the soil microbiome discussion to argue that industrial farming has devastated an invisible but crucial ecosystem — the broader point being hidden ecological damage with consequences for agricultural productivity. Choice A is not the point; precision of measurement is not discussed. Choice C overstates what the passage says — it states fertilizers cannot 'fully replicate' microbial functions, not that they are wholly ineffective. Choice D inverts what the passage argues and makes an unsupported international comparison."
+  },
+  {
+    "id": "rw-008",
+    "domain": "Information and Ideas",
+    "rwSkill": "Command of Evidence (Textual)",
+    "mathSkill": null,
+    "difficulty": "HARD",
+    "stem": "Which choice best describes the function of the final sentence of the passage?",
+    "passage": "The history of architectural preservation is, in many respects, a history of regret. Cities demolished Victorian-era buildings in the 1950s and 1960s to make way for parking lots and highways, only to spend millions in later decades trying to recreate the pedestrian vitality those structures had once provided. Historic tax credits and preservation ordinances came too late to save Penn Station, the original Madison Square Garden, or hundreds of neighborhood landmarks. The architecture we fail to protect today will become the loss we mourn tomorrow.",
+    "options": [
+      { "label": "A", "text": "It introduces a counterargument to the passage's central claim." },
+      { "label": "B", "text": "It provides a specific historical example to support the preceding argument." },
+      { "label": "C", "text": "It generalizes the historical pattern described in the passage into a forward-looking warning." },
+      { "label": "D", "text": "It concedes that preservation efforts have ultimately been successful despite earlier setbacks." }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The final sentence ('The architecture we fail to protect today will become the loss we mourn tomorrow') takes the historical pattern of regret discussed throughout and projects it forward as a warning about present inaction. Choice A is incorrect — no counterargument is introduced. Choice B describes what the middle sentences do, not the final one. Choice D is the opposite of the passage's tone, which emphasizes ongoing failure rather than ultimate success."
+  },
+  {
+    "id": "rw-009",
+    "domain": "Craft and Structure",
+    "rwSkill": "Words in Context",
+    "mathSkill": null,
+    "difficulty": "EASY",
+    "stem": "As used in line 1, the word \"cultivated\" most nearly means",
+    "passage": "The diplomat had spent thirty years cultivating relationships with foreign counterparts, learning to read the subtle signals of negotiation — a pause before an answer, a slight shift in posture — that most people overlook. Her success stemmed not from any dramatic gesture but from patient attention to the texture of human interaction.",
+    "options": [
+      { "label": "A", "text": "grown in a garden" },
+      { "label": "B", "text": "carefully developed and nurtured" },
+      { "label": "C", "text": "formally educated" },
+      { "label": "D", "text": "harvested for use" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In context, 'cultivating' describes how the diplomat built relationships over thirty years through patient attention — meaning carefully developed and nurtured. While 'cultivating' can literally mean growing in a garden (Choice A) or harvesting (Choice D), those meanings are agricultural and don't fit the diplomatic context. 'Formally educated' (Choice C) relates to being cultured or refined but does not capture the relational work described here."
+  },
+  {
+    "id": "rw-010",
+    "domain": "Craft and Structure",
+    "rwSkill": "Words in Context",
+    "mathSkill": null,
+    "difficulty": "MEDIUM",
+    "stem": "As used in line 2, the word \"arrested\" most nearly means",
+    "passage": "The novel's opening image — a clock stopped at 9:14, its hands arrested mid-sweep — signals immediately that time itself is the novel's true subject. The protagonist lives in a kind of temporal suspension, unable to move forward while the grief of a single moment holds her in place.",
+    "options": [
+      { "label": "A", "text": "taken into legal custody" },
+      { "label": "B", "text": "halted or stopped" },
+      { "label": "C", "text": "attracted or fascinated" },
+      { "label": "D", "text": "formally charged with an offense" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The image is of a clock frozen mid-motion, so 'arrested' here means halted or stopped. The phrase 'hands arrested mid-sweep' describes the literal freezing of the clock's movement. Choices A and D both relate to the legal meaning of 'arrested,' which is irrelevant to a clock's hands. Choice C ('attracted or fascinated') reflects another common usage of 'arresting,' as in 'an arresting image,' but a clock's hands cannot be fascinated."
+  },
+  {
+    "id": "rw-011",
+    "domain": "Craft and Structure",
+    "rwSkill": "Words in Context",
+    "mathSkill": null,
+    "difficulty": "HARD",
+    "stem": "As used in line 2, the word \"animated\" most nearly means",
+    "passage": "Early critics dismissed the debate as purely academic, but the publication of new census data animated the conversation in unexpected ways. Economists who had previously agreed on basic projections now found themselves divided over fundamental assumptions, and what had been a collegial exchange became a contentious contest over methodology.",
+    "options": [
+      { "label": "A", "text": "depicted in a cartoon or film" },
+      { "label": "B", "text": "made cheerful and pleasant" },
+      { "label": "C", "text": "energized and intensified" },
+      { "label": "D", "text": "illustrated with graphics" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In context, the new census data transformed a previously dormant debate into a contentious one — 'animated' means energized and intensified. The passage immediately follows 'animated' with evidence of increased conflict among economists, confirming this meaning of intensification. Choices A and D relate to animation in the film or visual sense, which is irrelevant. Choice B (made cheerful) contradicts the tone — the debate became contentious, not pleasant."
+  },
+  {
+    "id": "rw-012",
+    "domain": "Craft and Structure",
+    "rwSkill": "Text Structure and Purpose",
+    "mathSkill": null,
+    "difficulty": "MEDIUM",
+    "stem": "What is the primary purpose of the passage?",
+    "passage": "Critics of standardized testing often argue that such tests measure only a narrow band of academic ability, rewarding those who can memorize test-taking strategies rather than those who possess genuine intellectual curiosity or creative thinking. While this criticism has merit, it overlooks the question of what the alternative would be. Holistic admissions processes, however well-intentioned, have historically been susceptible to the biases and preferences of individual reviewers, often disadvantaging first-generation college students who lack the coaching to present themselves compellingly on paper.",
+    "options": [
+      { "label": "A", "text": "To argue that standardized testing should be abolished in favor of holistic admissions" },
+      { "label": "B", "text": "To present a critique of standardized testing and then complicate it by identifying a problem with the proposed alternative" },
+      { "label": "C", "text": "To defend standardized testing as a fair and comprehensive measure of student ability" },
+      { "label": "D", "text": "To trace the history of college admissions practices in the United States" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The passage acknowledges the critique of standardized testing ('this criticism has merit') but then pivots to challenge the implied alternative (holistic admissions), noting its own susceptibility to bias. This structure — raise a point, then complicate it — matches Choice B precisely. Choice A is the opposite of the passage's direction. Choice C overstates the author's position; the author does not call testing 'fair and comprehensive.' Choice D is entirely absent from the passage."
+  },
+  {
+    "id": "rw-013",
+    "domain": "Craft and Structure",
+    "rwSkill": "Text Structure and Purpose",
+    "mathSkill": null,
+    "difficulty": "HARD",
+    "stem": "The author mentions the experiments of Ivan Pavlov primarily to",
+    "passage": "Behavioral psychology built its early reputation on the conviction that observable actions, not internal mental states, were the proper subject of scientific inquiry. The experiments of Ivan Pavlov, who demonstrated that dogs could be conditioned to salivate in response to a bell, seemed to confirm that complex behaviors could be explained through simple stimulus-response associations. Later researchers such as B.F. Skinner extended this framework to argue that all human behavior — from language acquisition to moral reasoning — was the product of reinforcement history rather than innate mental structures.",
+    "options": [
+      { "label": "A", "text": "challenge the broader claims of behavioral psychology" },
+      { "label": "B", "text": "illustrate the foundational evidence that supported behaviorism's core premise" },
+      { "label": "C", "text": "demonstrate that animal behavior is more complex than previously believed" },
+      { "label": "D", "text": "introduce a researcher whose work was later discredited by Skinner" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The passage uses Pavlov's conditioning experiments as an example ('seemed to confirm') of how observable stimulus-response behavior appeared to validate behaviorism's claim that internal mental states need not be invoked. Choice A is incorrect — Pavlov's work is presented as supporting, not challenging, behaviorism. Choice C misreads the purpose; the focus is on what the experiments suggested about behavior in general, not about animal complexity specifically. Choice D is factually wrong — Skinner extended Pavlov's framework rather than discrediting it."
+  },
+  {
+    "id": "rw-014",
+    "domain": "Craft and Structure",
+    "rwSkill": "Cross-Text Connections",
+    "mathSkill": null,
+    "difficulty": "MEDIUM",
+    "stem": "Based on the two passages, both authors would most likely agree with which of the following statements?",
+    "passage": "Passage 1: Remote work has demonstrated that productivity is largely independent of physical location. Studies conducted during the widespread adoption of remote work found that knowledge workers maintained or exceeded their pre-pandemic output while working from home. The office, it turns out, was never a prerequisite for effective collaboration — it was a habit of industrial-era management.\n\nPassage 2: The push to return workers to offices ignores the significant quality-of-life improvements that flexibility offers. Commuting costs, both in time and money, fall disproportionately on lower-income workers. Policies mandating in-person work effectively redistribute those costs back onto employees who can least afford them.",
+    "options": [
+      { "label": "A", "text": "In-person offices should be permanently abolished for all knowledge workers." },
+      { "label": "B", "text": "Remote work offers meaningful benefits that challenge traditional assumptions about where work must occur." },
+      { "label": "C", "text": "The primary concern with return-to-office mandates is their effect on worker productivity." },
+      { "label": "D", "text": "Remote work benefits experienced workers more than those who are early in their careers." }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Both passages argue that remote work provides genuine benefits — Passage 1 focuses on productivity and questions the necessity of the office; Passage 2 focuses on quality-of-life gains. Both challenge the assumption that physical presence is required for effective work. Choice A goes further than either passage argues. Choice C captures only Passage 1's argument, not Passage 2's. Choice D is not raised in either passage."
+  },
+  {
+    "id": "rw-015",
+    "domain": "Craft and Structure",
+    "rwSkill": "Cross-Text Connections",
+    "mathSkill": null,
+    "difficulty": "HARD",
+    "stem": "How would the author of Passage 2 most likely respond to the central claim of Passage 1?",
+    "passage": "Passage 1: Geoengineering — specifically, injecting reflective aerosols into the stratosphere to reduce solar radiation — offers a potentially fast and inexpensive tool for moderating global temperature rise. Given the pace of climate change and the slow progress of emissions reduction efforts, researchers argue that humanity may need this option as a last resort.\n\nPassage 2: Proposals to manipulate the global climate through stratospheric aerosol injection are dangerously premature. The atmospheric system is complex and poorly understood; interventions at planetary scale risk triggering regional disruptions — droughts, altered monsoon patterns — that could devastate agricultural systems in the Global South, harming populations that contributed least to the problem.",
+    "options": [
+      { "label": "A", "text": "By agreeing that geoengineering is necessary but arguing that it must be implemented more slowly." },
+      { "label": "B", "text": "By contending that geoengineering's apparent speed and low cost do not outweigh the risk of widespread unintended harm." },
+      { "label": "C", "text": "By suggesting that emissions reductions alone are sufficient to address climate change without any additional intervention." },
+      { "label": "D", "text": "By arguing that geoengineering research should be conducted only by governments, not private researchers." }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Passage 2 would challenge Passage 1's framing of geoengineering as fast and inexpensive by arguing those apparent advantages are outweighed by the risk of regional catastrophes — droughts and disrupted monsoons — that could harm vulnerable populations. Choice A misreads Passage 2, which opposes the intervention itself, not merely its timeline. Choice C is not claimed in Passage 2 — the author does not argue emissions cuts alone are sufficient. Choice D introduces a governance argument not present in Passage 2."
+  },
+  {
+    "id": "rw-016",
+    "domain": "Expression of Ideas",
+    "rwSkill": "Rhetorical Synthesis",
+    "mathSkill": null,
+    "difficulty": "EASY",
+    "stem": "The student wants to introduce the topic of urban heat islands by emphasizing the role of surface materials. Which choice most effectively accomplishes this goal?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "Urban areas are generally warmer than surrounding rural regions, a phenomenon with several contributing factors." },
+      { "label": "B", "text": "Dark surfaces such as asphalt and tar roofing absorb significantly more solar radiation than vegetated land, making surface composition a primary driver of urban heat islands." },
+      { "label": "C", "text": "Climate change affects urban and rural areas differently, which researchers continue to study." },
+      { "label": "D", "text": "City governments have proposed various solutions to reduce temperatures in densely populated areas." }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Choice B specifically names surface materials (asphalt, tar roofing) and explains their mechanism (absorbing more solar radiation), directly fulfilling the goal of emphasizing surface materials as a driver of urban heat islands. Choice A introduces the topic generally but does not emphasize surface materials. Choice C addresses climate change broadly, not surface materials specifically. Choice D focuses on solutions, not on the role of surface materials in causing the phenomenon."
+  },
+  {
+    "id": "rw-017",
+    "domain": "Expression of Ideas",
+    "rwSkill": "Rhetorical Synthesis",
+    "mathSkill": null,
+    "difficulty": "MEDIUM",
+    "stem": "The student is writing a report arguing that the cost of inaction on deferred infrastructure maintenance exceeds the cost of timely repairs. The student has found the following information:\n\n• A 2022 ASCE report found that deteriorating U.S. roads cost the average driver $1,000 per year in vehicle wear and fuel waste.\n• A bridge repair deferred by ten years typically costs 3–5 times more than it would have initially.\n• Congestion caused by aging infrastructure costs the U.S. economy an estimated $87 billion annually.\n\nWhich choice most effectively uses this information to support the student's argument?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "Infrastructure maintenance is an important issue that affects drivers and businesses across the country." },
+      { "label": "B", "text": "The ASCE report found that roads are deteriorating in many parts of the United States." },
+      { "label": "C", "text": "Deferring infrastructure maintenance multiplies future repair costs while simultaneously imposing ongoing economic losses: a deferred bridge repair eventually costs 3–5 times more, deteriorating roads already drain $1,000 per year from each driver, and aging infrastructure imposes $87 billion annually in congestion costs on the broader economy." },
+      { "label": "D", "text": "Bridge repairs are expensive and should be prioritized by state governments, according to engineering experts." }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Choice C weaves together all three data points from the notes to make the specific argument that inaction is more costly than timely repair, which directly supports the stated goal. Choice A is vague and uses none of the quantitative data. Choice B cites only one data point and does not make the cost-of-inaction argument. Choice D mentions only bridge repairs, omits the vehicle and congestion cost figures, and does not explicitly argue that inaction is more expensive than repair."
+  },
+  {
+    "id": "rw-018",
+    "domain": "Expression of Ideas",
+    "rwSkill": "Rhetorical Synthesis",
+    "mathSkill": null,
+    "difficulty": "HARD",
+    "stem": "The student wants to conclude a persuasive essay arguing that public transit investment reduces traffic congestion, specifically by emphasizing a benefit for drivers who never use transit. Which choice most effectively accomplishes this goal?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "For these reasons, investment in public transit creates broad benefits for urban communities." },
+      { "label": "B", "text": "Transit riders, of course, benefit directly from expanded service and more frequent routes." },
+      { "label": "C", "text": "Even drivers who never board a bus or train benefit when robust transit pulls other commuters off the road, reducing the congestion that would otherwise slow their own journeys." },
+      { "label": "D", "text": "Public transit investment requires significant upfront capital but tends to pay for itself over time through reduced infrastructure maintenance costs." }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Choice C specifically addresses the consequence for non-transit users (drivers) — namely, reduced road congestion — which directly fulfills the goal of emphasizing a benefit for people who don't use transit. Choice A is a generic conclusion that doesn't specify any benefit for drivers in particular. Choice B focuses on transit riders, not drivers. Choice D discusses financial payback, not congestion benefits for drivers who avoid transit."
+  },
+  {
+    "id": "rw-019",
+    "domain": "Expression of Ideas",
+    "rwSkill": "Transitions",
+    "mathSkill": null,
+    "difficulty": "EASY",
+    "stem": "Which choice completes the text with the most logical transition?\n\nEarly aviation pioneers faced enormous public skepticism. _______, within two decades of the Wright Brothers' first flight, commercial passenger air travel had become a viable industry.",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "Similarly," },
+      { "label": "B", "text": "Nevertheless," },
+      { "label": "C", "text": "For instance," },
+      { "label": "D", "text": "As a result," }
+    ],
+    "correctAnswer": "B",
+    "explanation": "'Nevertheless' signals a contrast or concession — acknowledging the obstacle (public skepticism) while showing it was overcome (rapid industry growth). The two sentences are in tension, not agreement. 'Similarly' would imply the second sentence parallels the first, which it does not. 'For instance' would indicate an example of the skepticism, not a contrasting outcome. 'As a result' implies the rapid growth was caused by the skepticism, which reverses the logic."
+  },
+  {
+    "id": "rw-020",
+    "domain": "Expression of Ideas",
+    "rwSkill": "Transitions",
+    "mathSkill": null,
+    "difficulty": "MEDIUM",
+    "stem": "Which choice completes the text with the most logical transition?\n\nThe study found that participants who slept fewer than six hours per night performed significantly worse on memory consolidation tasks. _______, those who slept eight or more hours showed a 40% improvement in recall compared to their sleep-deprived counterparts.",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "In contrast," },
+      { "label": "B", "text": "Therefore," },
+      { "label": "C", "text": "Moreover," },
+      { "label": "D", "text": "For example," }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The passage contrasts two groups — those with fewer than six hours of sleep and those with eight or more hours — so a contrast transition is needed. 'In contrast' precisely signals a direct comparison between two opposing outcomes. 'Therefore' implies the well-rested group's improvement was caused by the sleep-deprived group's poor performance, which is illogical. 'Moreover' signals addition, implying the second sentence adds to the first rather than presenting an opposing case. 'For example' implies the second sentence illustrates the first, not contrasts it."
+  },
+  {
+    "id": "rw-021",
+    "domain": "Expression of Ideas",
+    "rwSkill": "Transitions",
+    "mathSkill": null,
+    "difficulty": "HARD",
+    "stem": "Which choice completes the text with the most logical transition?\n\nProponents of nuclear energy argue that it produces almost no greenhouse gas emissions during operation. _______, the full lifecycle assessment of nuclear power — accounting for uranium mining, plant construction, and waste storage — reveals a carbon footprint that, while smaller than coal, is not negligible.",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "Consequently," },
+      { "label": "B", "text": "In addition," },
+      { "label": "C", "text": "That said," },
+      { "label": "D", "text": "Likewise," }
+    ],
+    "correctAnswer": "C",
+    "explanation": "'That said' is a concessive transition that acknowledges the preceding point while introducing a qualification or complication — exactly the structure here, where operational emissions are low but lifecycle analysis reveals a more nuanced picture. 'Consequently' implies the lifecycle assessment is a result of proponents' claims, which is illogical. 'In addition' suggests the second sentence adds support to the first rather than complicating it. 'Likewise' implies similarity, but the second sentence introduces a contrasting nuance about the full carbon footprint."
+  },
+  {
+    "id": "rw-022",
+    "domain": "Standard English Conventions",
+    "rwSkill": "Boundaries",
+    "mathSkill": null,
+    "difficulty": "EASY",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe city council approved the new zoning regulations _______ the mayor signed the legislation into law the following morning.",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "and" },
+      { "label": "B", "text": "and," },
+      { "label": "C", "text": "," },
+      { "label": "D", "text": "; however," }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Two independent clauses joined by the coordinating conjunction 'and' do not require a comma when the clauses are short and closely related. 'And' alone correctly joins the two clauses. Choice B adds an unnecessary comma before 'and' without a preceding introductory element or long clause to justify it. Choice C uses only a comma, creating a comma splice between two independent clauses. Choice D introduces 'however,' which implies contrast where none exists — both clauses describe sequential, cooperative actions."
+  },
+  {
+    "id": "rw-023",
+    "domain": "Standard English Conventions",
+    "rwSkill": "Boundaries",
+    "mathSkill": null,
+    "difficulty": "MEDIUM",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nDr. Khatri's research on oceanic dead zones, _______ she has conducted for over a decade, has been cited in more than two hundred peer-reviewed studies.",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "which" },
+      { "label": "B", "text": "that" },
+      { "label": "C", "text": "and it" },
+      { "label": "D", "text": ";" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "'Which' is correct for a nonrestrictive relative clause set off by commas — the clause 'which she has conducted for over a decade' adds supplementary information about the research without being essential to identifying it. 'That' introduces restrictive clauses, which are not set off by commas; using 'that' here after a comma would be nonstandard. 'And it' creates an awkward run-on construction. A semicolon (Choice D) is used between independent clauses, but 'she has conducted for over a decade' is a dependent relative clause, not an independent one."
+  },
+  {
+    "id": "rw-024",
+    "domain": "Standard English Conventions",
+    "rwSkill": "Boundaries",
+    "mathSkill": null,
+    "difficulty": "HARD",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nFermentation, the process by which microorganisms convert sugars into alcohol or acids, _______ humanity's oldest biotechnologies.",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "representing one of" },
+      { "label": "B", "text": "it represents one of" },
+      { "label": "C", "text": "represents one of" },
+      { "label": "D", "text": "which represents one of" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The subject of the sentence is 'Fermentation,' and the phrase 'the process by which microorganisms convert sugars into alcohol or acids' is a nonrestrictive appositive set off by commas. The main clause still needs a finite verb, so 'represents' (Choice C) correctly serves as the predicate. Choice A uses a participle ('representing') instead of a finite verb, leaving the sentence without a main predicate. Choice B inserts a redundant pronoun 'it,' creating a double-subject error. Choice D turns the predicate into a relative clause, again removing the sentence's main verb."
+  },
+  {
+    "id": "rw-025",
+    "domain": "Standard English Conventions",
+    "rwSkill": "Form/Structure/Sense",
+    "mathSkill": null,
+    "difficulty": "EASY",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach of the laboratory samples _______ analyzed twice to ensure accuracy.",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "were" },
+      { "label": "B", "text": "was" },
+      { "label": "C", "text": "are" },
+      { "label": "D", "text": "have been" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "'Each' is a singular indefinite pronoun and always takes a singular verb. 'Was' is the correct singular past-tense form. The prepositional phrase 'of the laboratory samples' modifies 'each' but does not change its singular nature — the grammatical subject is 'each,' not 'samples.' 'Were' is plural and therefore incorrect. 'Are' is present tense, inconsistent with the past-tense context implied by 'analyzed.' 'Have been' is present perfect, which is also inconsistent with the straightforward past-tense context."
+  },
+  {
+    "id": "rw-026",
+    "domain": "Standard English Conventions",
+    "rwSkill": "Form/Structure/Sense",
+    "mathSkill": null,
+    "difficulty": "MEDIUM",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBy the time the expedition returned to base camp, the team _______ nearly 400 kilometers of previously unmapped terrain.",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "charted" },
+      { "label": "B", "text": "has charted" },
+      { "label": "C", "text": "had charted" },
+      { "label": "D", "text": "was charting" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The sentence describes an action (charting terrain) completed before another past event (returning to base camp). The past perfect tense ('had charted') is used for actions completed prior to a specified past moment — exactly what 'by the time' signals. 'Charted' (simple past) does not convey the prior-sequence relationship clearly. 'Has charted' is present perfect, which is inconsistent with the past-framed narrative. 'Was charting' (past progressive) implies the charting was still ongoing at the moment of return, contradicting 'by the time,' which signals completion."
+  },
+  {
+    "id": "rw-027",
+    "domain": "Standard English Conventions",
+    "rwSkill": "Form/Structure/Sense",
+    "mathSkill": null,
+    "difficulty": "HARD",
+    "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe board's decision to restructure the company's supply chain, though controversial among shareholders, _______ widely praised by logistics experts who cited long-term cost projections.",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "were" },
+      { "label": "B", "text": "was" },
+      { "label": "C", "text": "have been" },
+      { "label": "D", "text": "being" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The grammatical subject is 'decision' (singular), not 'board' or 'shareholders.' The interrupting phrase 'though controversial among shareholders' is a concessive clause set off by commas and does not change the subject. Therefore, the singular past-tense verb 'was' is required. 'Were' treats the subject as plural. 'Have been' is present perfect and does not agree with the singular subject. 'Being' is a participle, not a finite verb, which would leave the sentence without a main predicate."
+  },
+  {
+    "id": "math-001",
+    "domain": "Algebra",
+    "rwSkill": null,
+    "mathSkill": "Linear equations in one variable",
+    "difficulty": "EASY",
+    "stem": "A plumber charges a flat fee of $75 for a service call plus $50 per hour for labor. If a customer's total bill was $275, how many hours did the plumber work?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "3" },
+      { "label": "B", "text": "4" },
+      { "label": "C", "text": "5" },
+      { "label": "D", "text": "6" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Set up the equation: 75 + 50h = 275. Subtract 75 from both sides: 50h = 200. Divide by 50: h = 4. The plumber worked 4 hours. Check: 75 + 50(4) = 75 + 200 = 275. Choices A, C, and D produce totals of $225, $325, and $375 respectively — none of which equal $275."
+  },
+  {
+    "id": "math-002",
+    "domain": "Algebra",
+    "rwSkill": null,
+    "mathSkill": "Linear equations in one variable",
+    "difficulty": "MEDIUM",
+    "stem": "If 3(2x − 4) + 5 = 2(x + 3) + 11, what is the value of x?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "3" },
+      { "label": "B", "text": "4" },
+      { "label": "C", "text": "5" },
+      { "label": "D", "text": "6" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Expand the left side: 3(2x − 4) + 5 = 6x − 12 + 5 = 6x − 7. Expand the right side: 2(x + 3) + 11 = 2x + 6 + 11 = 2x + 17. Set equal: 6x − 7 = 2x + 17. Subtract 2x from both sides: 4x − 7 = 17. Add 7: 4x = 24. Divide: x = 6. Check: Left: 3(12 − 4) + 5 = 3(8) + 5 = 29. Right: 2(9) + 11 = 29 ✓."
+  },
+  {
+    "id": "math-003",
+    "domain": "Algebra",
+    "rwSkill": null,
+    "mathSkill": "Linear functions",
+    "difficulty": "EASY",
+    "stem": "A car rental company charges a base fee of $40 per day plus $0.20 per mile driven. Which of the following functions gives the total cost C, in dollars, for renting the car for d days and driving m miles?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "C = 40d + 0.20m" },
+      { "label": "B", "text": "C = 40m + 0.20d" },
+      { "label": "C", "text": "C = 0.20(40d + m)" },
+      { "label": "D", "text": "C = 40 + 0.20(d + m)" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The cost has two components: $40 per day for d days gives 40d, and $0.20 per mile for m miles gives 0.20m. Total cost C = 40d + 0.20m. Choice B swaps the roles of d and m, incorrectly charging $40 per mile and $0.20 per day. Choice C multiplies the entire expression by 0.20, applying the per-mile rate to the daily fee as well. Choice D adds d and m as if they share the same unit, which they don't."
+  },
+  {
+    "id": "math-004",
+    "domain": "Algebra",
+    "rwSkill": null,
+    "mathSkill": "Linear functions",
+    "difficulty": "MEDIUM",
+    "stem": "The graph of a linear function f passes through the points (−2, 7) and (4, −5). What is the value of f(1)?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "−1" },
+      { "label": "B", "text": "1" },
+      { "label": "C", "text": "3" },
+      { "label": "D", "text": "−3" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Find the slope: m = (−5 − 7) / (4 − (−2)) = −12/6 = −2. Use point-slope form with (4, −5): y + 5 = −2(x − 4) → y = −2x + 3. So f(1) = −2(1) + 3 = 1. Verify with given points: f(−2) = −2(−2) + 3 = 7 ✓; f(4) = −2(4) + 3 = −5 ✓."
+  },
+  {
+    "id": "math-005",
+    "domain": "Algebra",
+    "rwSkill": null,
+    "mathSkill": "Systems of linear equations in two variables",
+    "difficulty": "MEDIUM",
+    "stem": "A school store sells notebooks for $3 each and pens for $1.50 each. A student bought a total of 10 items and spent exactly $21. How many notebooks did the student buy?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "4" },
+      { "label": "B", "text": "5" },
+      { "label": "C", "text": "6" },
+      { "label": "D", "text": "7" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Let n = notebooks and p = pens. Set up the system: n + p = 10 and 3n + 1.5p = 21. From the first equation, p = 10 − n. Substitute: 3n + 1.5(10 − n) = 21 → 3n + 15 − 1.5n = 21 → 1.5n = 6 → n = 4. Check: 4 notebooks + 6 pens = 10 items; 3(4) + 1.5(6) = 12 + 9 = 21 ✓."
+  },
+  {
+    "id": "math-006",
+    "domain": "Algebra",
+    "rwSkill": null,
+    "mathSkill": "Systems of linear equations in two variables",
+    "difficulty": "HARD",
+    "stem": "In the system of equations below, k is a constant. For what value of k does the system have infinitely many solutions?\n\n4x − 2y = 10\n6x − 3y = k",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "10" },
+      { "label": "B", "text": "12" },
+      { "label": "C", "text": "15" },
+      { "label": "D", "text": "18" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A system has infinitely many solutions when both equations represent the same line. Multiply the first equation by 3/2: (3/2)(4x − 2y) = (3/2)(10) → 6x − 3y = 15. For the second equation to be identical to this result, k must equal 15. Any other value of k makes the equations inconsistent (same left-side coefficients, different right-side constants), yielding no solution. Choices A, B, and D all produce parallel, non-intersecting lines — no solution."
+  },
+  {
+    "id": "math-007",
+    "domain": "Algebra",
+    "rwSkill": null,
+    "mathSkill": "Linear inequalities",
+    "difficulty": "EASY",
+    "stem": "A theater has a maximum capacity of 350 people. There are already 218 people seated. Which inequality represents the number of additional people, p, who can still enter the theater without exceeding capacity?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "p ≤ 132" },
+      { "label": "B", "text": "p < 132" },
+      { "label": "C", "text": "p ≥ 132" },
+      { "label": "D", "text": "p ≤ 350" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The total number of people cannot exceed the 350-person capacity: 218 + p ≤ 350. Subtracting 218: p ≤ 132. The theater can accommodate at most 132 more people. Choice B uses strict inequality (<), which would exclude the case where exactly 132 additional people enter — but filling precisely to capacity is permissible. Choice C reverses the direction of the inequality. Choice D ignores the 218 people already seated."
+  },
+  {
+    "id": "math-008",
+    "domain": "Algebra",
+    "rwSkill": null,
+    "mathSkill": "Linear inequalities",
+    "difficulty": "HARD",
+    "stem": "A delivery service charges $5.00 per package plus a $12 fuel surcharge per trip. A business wants to spend no more than $87 per trip. What is the maximum number of packages the business can ship per trip?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "13" },
+      { "label": "B", "text": "14" },
+      { "label": "C", "text": "15" },
+      { "label": "D", "text": "16" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Let p = number of packages. Total cost inequality: 5p + 12 ≤ 87. Subtract 12: 5p ≤ 75. Divide: p ≤ 15. The maximum number of packages is 15. Check: 5(15) + 12 = 75 + 12 = 87 ≤ 87 ✓. For p = 16: 5(16) + 12 = 92 > 87 ✗. Choices A and B are below the maximum. Choice D exceeds the budget."
+  },
+  {
+    "id": "math-009",
+    "domain": "Advanced Math",
+    "rwSkill": null,
+    "mathSkill": "Equivalent expressions",
+    "difficulty": "MEDIUM",
+    "stem": "Which of the following is equivalent to 2x² + 5x − 3?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "(2x − 1)(x + 3)" },
+      { "label": "B", "text": "(2x + 1)(x − 3)" },
+      { "label": "C", "text": "(2x − 3)(x + 1)" },
+      { "label": "D", "text": "(2x + 3)(x − 1)" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Factor 2x² + 5x − 3. We need (2x + a)(x + b) where ab = −3 and 2b + a = 5. Testing a = −1, b = 3: (2x − 1)(x + 3) = 2x² + 6x − x − 3 = 2x² + 5x − 3 ✓. Choice B: (2x + 1)(x − 3) = 2x² − 6x + x − 3 = 2x² − 5x − 3 ✗. Choice C: (2x − 3)(x + 1) = 2x² + 2x − 3x − 3 = 2x² − x − 3 ✗. Choice D: (2x + 3)(x − 1) = 2x² − 2x + 3x − 3 = 2x² + x − 3 ✗."
+  },
+  {
+    "id": "math-010",
+    "domain": "Advanced Math",
+    "rwSkill": null,
+    "mathSkill": "Equivalent expressions",
+    "difficulty": "HARD",
+    "stem": "Which expression is equivalent to (3x³ − 2x² + 4x − 8) ÷ (x − 2)?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "3x² + 4x + 12" },
+      { "label": "B", "text": "3x² + 4x − 8" },
+      { "label": "C", "text": "3x² − 4x + 12" },
+      { "label": "D", "text": "3x² + 4x + 12 + 16/(x − 2)" }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Use synthetic division with root 2 on coefficients [3, −2, 4, −8]. Bring down 3. Then: 3×2 = 6; −2+6 = 4. Then: 4×2 = 8; 4+8 = 12. Then: 12×2 = 24; −8+24 = 16 (remainder). The quotient is 3x² + 4x + 12 with remainder 16, giving the full expression 3x² + 4x + 12 + 16/(x−2). Choices A, B, and C ignore the nonzero remainder or use incorrect coefficients."
+  },
+  {
+    "id": "math-011",
+    "domain": "Advanced Math",
+    "rwSkill": null,
+    "mathSkill": "Nonlinear equations",
+    "difficulty": "MEDIUM",
+    "stem": "What are the solutions to the equation x² − 3x − 18 = 0?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "x = 6 and x = −3" },
+      { "label": "B", "text": "x = −6 and x = 3" },
+      { "label": "C", "text": "x = 9 and x = −2" },
+      { "label": "D", "text": "x = 6 and x = 3" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Factor: x² − 3x − 18 = (x − 6)(x + 3) = 0. Setting each factor to zero: x = 6 and x = −3. Check: (6)² − 3(6) − 18 = 36 − 18 − 18 = 0 ✓; (−3)² − 3(−3) − 18 = 9 + 9 − 18 = 0 ✓. Choice B has the wrong signs. Choice C gives x² − 7x − 18 = 0, a different equation. Choice D gives positive solutions only, but x = 3 does not satisfy the original equation: 9 − 9 − 18 = −18 ≠ 0."
+  },
+  {
+    "id": "math-012",
+    "domain": "Advanced Math",
+    "rwSkill": null,
+    "mathSkill": "Nonlinear equations",
+    "difficulty": "HARD",
+    "stem": "A ball is thrown upward from the top of a 48-foot building with an initial velocity of 32 feet per second. Its height h, in feet above the ground, after t seconds is given by h(t) = −16t² + 32t + 48. After how many seconds does the ball hit the ground?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "1" },
+      { "label": "B", "text": "2" },
+      { "label": "C", "text": "3" },
+      { "label": "D", "text": "4" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Set h(t) = 0: −16t² + 32t + 48 = 0. Divide by −16: t² − 2t − 3 = 0. Factor: (t − 3)(t + 1) = 0, giving t = 3 or t = −1. Since time must be positive, the ball hits the ground at t = 3 seconds. Check: h(3) = −16(9) + 32(3) + 48 = −144 + 96 + 48 = 0 ✓."
+  },
+  {
+    "id": "math-013",
+    "domain": "Advanced Math",
+    "rwSkill": null,
+    "mathSkill": "Nonlinear functions",
+    "difficulty": "MEDIUM",
+    "stem": "The function f is defined by f(x) = 2x² − 8x + 6. What is the minimum value of f?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "−2" },
+      { "label": "B", "text": "−1" },
+      { "label": "C", "text": "2" },
+      { "label": "D", "text": "6" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The minimum of an upward-opening parabola occurs at x = −b/(2a) = 8/4 = 2. Evaluate: f(2) = 2(4) − 8(2) + 6 = 8 − 16 + 6 = −2. Alternatively, complete the square: 2(x² − 4x) + 6 = 2(x − 2)² − 8 + 6 = 2(x − 2)² − 2, confirming the vertex value is −2. Choice D (6) is f(0), the y-intercept. Choices B and C are not produced by this function."
+  },
+  {
+    "id": "math-014",
+    "domain": "Advanced Math",
+    "rwSkill": null,
+    "mathSkill": "Systems of nonlinear equations",
+    "difficulty": "HARD",
+    "stem": "If y = x² − 4 and y = 2x − 1, which of the following gives the x-coordinates of the intersection points of the two equations in the xy-plane?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "x = −1 and x = 3" },
+      { "label": "B", "text": "x = 1 and x = −3" },
+      { "label": "C", "text": "x = −1 and x = −3" },
+      { "label": "D", "text": "x = 1 and x = 3" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Set the expressions equal: x² − 4 = 2x − 1 → x² − 2x − 3 = 0 → (x − 3)(x + 1) = 0, giving x = 3 and x = −1. Check x = 3: y = 2(3) − 1 = 5 and y = 9 − 4 = 5 ✓. Check x = −1: y = 2(−1) − 1 = −3 and y = 1 − 4 = −3 ✓."
+  },
+  {
+    "id": "math-015",
+    "domain": "Problem-Solving and Data Analysis",
+    "rwSkill": null,
+    "mathSkill": "Ratios/rates/proportional relationships",
+    "difficulty": "EASY",
+    "stem": "A recipe calls for 2.5 cups of flour to make 24 cookies. At the same rate, how many cups of flour are needed to make 60 cookies?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "5.5" },
+      { "label": "B", "text": "6" },
+      { "label": "C", "text": "6.25" },
+      { "label": "D", "text": "7" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Set up a proportion: 2.5/24 = x/60. Cross-multiply: 24x = 150. Divide: x = 6.25 cups. Alternatively, 60/24 = 2.5, so multiply 2.5 × 2.5 = 6.25. Choice B (6 cups) would only make 57.6 cookies. Choices A and D are not derived from a correct proportional calculation."
+  },
+  {
+    "id": "math-016",
+    "domain": "Problem-Solving and Data Analysis",
+    "rwSkill": null,
+    "mathSkill": "Percentages",
+    "difficulty": "MEDIUM",
+    "stem": "A jacket originally priced at $180 is on sale for 25% off. Sales tax of 8% is then applied to the sale price. What is the final cost of the jacket, to the nearest cent?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "$145.80" },
+      { "label": "B", "text": "$146.16" },
+      { "label": "C", "text": "$148.50" },
+      { "label": "D", "text": "$151.20" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Sale price after 25% discount: $180 × 0.75 = $135. Apply 8% tax to the sale price: $135 × 1.08 = $145.80. Choice B results from applying the discount to an incorrect base. Choice C applies the tax to the original price before discounting. Choice D applies only the tax to the original $180 without taking the discount, giving $180 × 1.08 − something — it is not derived from a correct sequence of operations."
+  },
+  {
+    "id": "math-017",
+    "domain": "Problem-Solving and Data Analysis",
+    "rwSkill": null,
+    "mathSkill": "Statistics (mean/median/range)",
+    "difficulty": "MEDIUM",
+    "stem": "Seven students scored the following on a quiz: 72, 85, 91, 68, 85, 79, and 96. Which of the following correctly lists the mean, median, and mode of these scores?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "Mean ≈ 82.3, Median = 85, Mode = 85" },
+      { "label": "B", "text": "Mean ≈ 82.3, Median = 79, Mode = 85" },
+      { "label": "C", "text": "Mean = 85, Median = 85, Mode = 79" },
+      { "label": "D", "text": "Mean ≈ 82.3, Median = 85, Mode = 79" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Sum: 72+85+91+68+85+79+96 = 576. Mean = 576/7 ≈ 82.3. Arranged in order: 68, 72, 79, 85, 85, 91, 96. The middle (4th) value is 85, so median = 85. Mode = 85, the only value that appears more than once (twice). Choice B has the wrong median (79 is the third value, not the fourth). Choice C has the wrong mean. Choice D correctly identifies the mean and median but lists mode as 79, which appears only once."
+  },
+  {
+    "id": "math-018",
+    "domain": "Problem-Solving and Data Analysis",
+    "rwSkill": null,
+    "mathSkill": "Probability",
+    "difficulty": "MEDIUM",
+    "stem": "A bag contains 5 red marbles, 3 blue marbles, and 2 green marbles. If one marble is drawn at random, what is the probability that it is NOT red?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "1/2" },
+      { "label": "B", "text": "3/5" },
+      { "label": "C", "text": "1/5" },
+      { "label": "D", "text": "2/5" }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Total marbles: 5 + 3 + 2 = 10. Non-red marbles: 3 blue + 2 green = 5. P(not red) = 5/10 = 1/2. Choice B (3/5) is a common error from treating the 6 non-red marbles as if there were 6 of them — but there are only 5. Choice C (1/5) equals 2/10, which is only the probability of drawing a green marble. Choice D (2/5) equals 4/10, which does not correspond to any subset of marbles in this problem."
+  },
+  {
+    "id": "math-019",
+    "domain": "Problem-Solving and Data Analysis",
+    "rwSkill": null,
+    "mathSkill": "Probability",
+    "difficulty": "HARD",
+    "stem": "In a survey of 200 students, 120 play a sport and 90 play a musical instrument. If 40 students do both, what is the probability that a randomly selected student plays a sport OR a musical instrument (or both)?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "0.75" },
+      { "label": "B", "text": "0.80" },
+      { "label": "C", "text": "0.85" },
+      { "label": "D", "text": "0.90" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Apply the inclusion-exclusion principle: |Sport ∪ Instrument| = |Sport| + |Instrument| − |Both| = 120 + 90 − 40 = 170. Probability = 170/200 = 0.85. Choice A (0.75) corresponds to 150 students — a common error from subtracting both groups twice. Choice B (0.80) corresponds to 160 students. Choice D (0.90) corresponds to 180 students, which would result from adding 120 + 90 − 30."
+  },
+  {
+    "id": "math-020",
+    "domain": "Geometry and Trigonometry",
+    "rwSkill": null,
+    "mathSkill": "Area and volume",
+    "difficulty": "EASY",
+    "stem": "A rectangular swimming pool is 25 meters long and 10 meters wide. The pool is uniformly 2 meters deep. What is the volume of water, in cubic meters, needed to fill the pool completely?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "250" },
+      { "label": "B", "text": "350" },
+      { "label": "C", "text": "500" },
+      { "label": "D", "text": "700" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Volume of a rectangular prism = length × width × height = 25 × 10 × 2 = 500 cubic meters. Choice A (250) results from multiplying only length × width and omitting the depth. Choice B (350) does not correspond to a correct calculation with the given dimensions. Choice D (700) may result from incorrectly multiplying 25 × 10 × 2.8 or another arithmetic error."
+  },
+  {
+    "id": "math-021",
+    "domain": "Geometry and Trigonometry",
+    "rwSkill": null,
+    "mathSkill": "Lines/angles/triangles",
+    "difficulty": "MEDIUM",
+    "stem": "In triangle ABC, angle A measures 47° and angle B measures 68°. What is the measure of the exterior angle at vertex C?",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "65°" },
+      { "label": "B", "text": "115°" },
+      { "label": "C", "text": "125°" },
+      { "label": "D", "text": "133°" }
+    ],
+    "correctAnswer": "B",
+    "explanation": "By the Exterior Angle Theorem, an exterior angle of a triangle equals the sum of the two non-adjacent interior angles: 47° + 68° = 115°. Equivalently, interior angle C = 180° − 47° − 68° = 65°, and the exterior angle at C = 180° − 65° = 115°. Choice A (65°) is the interior angle at C, not the exterior angle. Choices C and D are not derivable from the given angle measures."
+  },
+  {
+    "id": "math-022",
+    "domain": "Geometry and Trigonometry",
+    "rwSkill": null,
+    "mathSkill": "Area and volume",
+    "difficulty": "HARD",
+    "stem": "A cylindrical water tank with a radius of 3 feet and a height of 8 feet is filled to the brim. A solid sphere with a radius of 1.5 feet is fully submerged in the tank. Approximately how many cubic feet of water overflow? (Use π ≈ 3.14)",
+    "passage": null,
+    "options": [
+      { "label": "A", "text": "7.07" },
+      { "label": "B", "text": "10.60" },
+      { "label": "C", "text": "14.13" },
+      { "label": "D", "text": "28.27" }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By Archimedes' principle, the volume of water displaced equals the volume of the submerged sphere. Volume of sphere = (4/3)πr³ = (4/3)(3.14)(1.5)³ = (4/3)(3.14)(3.375) ≈ (4/3)(10.5975) ≈ 14.13 cubic feet. The tank dimensions are provided as context; the overflow equals only the sphere's volume. Choice A results from using r = 1.2. Choice B is a miscalculation. Choice D results from using r = 3 (the tank's radius) instead of the sphere's radius of 1.5."
+  }
+]

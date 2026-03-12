@@ -1,0 +1,9 @@
+[build]
+  builder = "dockerfile"
+  dockerfilePath = "Dockerfile"
+
+[deploy]
+  # Migrations run as a one-off deploy step; server starts clean
+  startCommand = "node server.js"
+  restartPolicyType = "ON_FAILURE"
+  restartPolicyMaxRetries = 3

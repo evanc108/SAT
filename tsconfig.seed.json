@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "noEmit": false,
+    "esModuleInterop": true
+  },
+  "include": [
+    "prisma/seed.ts",
+    "src/content/questions.json",
+    "src/generated/prisma/**/*",
+    "src/workers/**/*",
+    "src/services/**/*",
+    "src/lib/**/*",
+    "src/types/**/*"
+  ]
+}

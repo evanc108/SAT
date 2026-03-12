@@ -1,26 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300..900;1,14..32,300..900&display=swap');
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ─── Design Tokens ───────────────────────────────────────────────────────── */
+@theme {
+  /* Forest green — primary brand */
+  --color-forest-50:  #f0faf3;
+  --color-forest-100: #d6f0df;
+  --color-forest-200: #aedec0;
+  --color-forest-300: #7ec49f;
+  --color-forest-400: #4fa87c;
+  --color-forest-500: #2e8a5c;
+  --color-forest-600: #1f6b42;
+  --color-forest-700: #165230;
+  --color-forest-800: #0e3a21;
+  --color-forest-900: #082516;
+  --color-forest-950: #04130b;
+
+  /* Lime — CTA accent */
+  --color-lime-100: #f3fbbf;
+  --color-lime-200: #e8f786;
+  --color-lime-300: #d4ee4a;
+  --color-lime-400: #c2e042;
+  --color-lime-500: #a8c830;
+  --color-lime-600: #8aaa1e;
+
+  /* Warm cream — backgrounds */
+  --color-cream-50:  #fdfcf8;
+  --color-cream-100: #f6f2ea;
+  --color-cream-200: #ede7d8;
+  --color-cream-300: #e0d8c3;
+
+  /* Section: Reading & Writing */
+  --color-rw-50:  #f5f3ff;
+  --color-rw-100: #ede9fe;
+  --color-rw-200: #ddd6fe;
+  --color-rw-600: #7c3aed;
+  --color-rw-700: #6d28d9;
+  --color-rw-800: #5b21b6;
+
+  /* Section: Math */
+  --color-math-50:  #eff6ff;
+  --color-math-100: #dbeafe;
+  --color-math-200: #bfdbfe;
+  --color-math-600: #2563eb;
+  --color-math-700: #1d4ed8;
+  --color-math-800: #1e40af;
+
+  /* Shadows */
+  --shadow-card:    0 1px 3px rgba(8,37,22,0.06), 0 1px 2px rgba(8,37,22,0.04);
+  --shadow-raised:  0 4px 16px rgba(8,37,22,0.09), 0 1px 4px rgba(8,37,22,0.05);
+  --shadow-modal:   0 24px 64px rgba(8,37,22,0.20), 0 8px 24px rgba(8,37,22,0.10);
+  --shadow-nav:     0 1px 0 rgba(255,255,255,0.08);
+
+  /* Font */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Spacing extras */
+  --spacing-18: 4.5rem;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ─── Base ─────────────────────────────────────────────────────────────────── */
+html {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-cream-100);
+  color: var(--color-forest-900);
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}
+
+/* ─── Reusable component classes ───────────────────────────────────────────── */
+
+/* Nav bar (forest green) */
+.nav-bar {
+  background-color: var(--color-forest-800);
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+/* White card */
+.card {
+  background-color: #fff;
+  border-radius: 14px;
+  border: 1px solid var(--color-cream-300);
+  box-shadow: var(--shadow-card);
+}
+
+/* Raised card (hover / modal) */
+.card-raised {
+  background-color: #fff;
+  border-radius: 16px;
+  border: 1px solid var(--color-cream-300);
+  box-shadow: var(--shadow-raised);
+}
+
+/* Lime CTA button */
+.btn-lime {
+  background-color: var(--color-lime-400);
+  color: var(--color-forest-900);
+  font-weight: 600;
+  border-radius: 9999px;
+  transition: background-color 120ms ease;
+}
+.btn-lime:hover { background-color: var(--color-lime-300); }
+.btn-lime:disabled { background-color: var(--color-lime-200); color: var(--color-forest-600); }
+
+/* Forest outline button */
+.btn-forest-outline {
+  background-color: transparent;
+  color: var(--color-forest-800);
+  font-weight: 600;
+  border: 1.5px solid var(--color-forest-700);
+  border-radius: 9999px;
+  transition: background-color 120ms ease;
+}
+.btn-forest-outline:hover { background-color: var(--color-forest-50); }
+
+/* Ghost button (light) */
+.btn-ghost {
+  background-color: transparent;
+  color: var(--color-forest-700);
+  font-weight: 500;
+  border-radius: 8px;
+  transition: background-color 120ms ease;
+}
+.btn-ghost:hover { background-color: var(--color-cream-200); }
+
+/* Section badge pill */
+.badge-rw {
+  background-color: var(--color-rw-100);
+  color: var(--color-rw-700);
+  border: 1px solid var(--color-rw-200);
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.65rem;
+}
+.badge-math {
+  background-color: var(--color-math-100);
+  color: var(--color-math-700);
+  border: 1px solid var(--color-math-200);
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.65rem;
+}
+
+/* Score ring text */
+.score-total {
+  font-size: 3.5rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: var(--color-forest-900);
+}
+.score-section {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+/* Progress bar track */
+.progress-track {
+  background-color: var(--color-cream-200);
+  border-radius: 9999px;
+  overflow: hidden;
+}
+.progress-fill {
+  background-color: var(--color-lime-400);
+  border-radius: 9999px;
+  height: 100%;
+  transition: width 500ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Test header (glassmorphism on forest) */
+.test-header {
+  background: rgba(14, 58, 33, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+/* Answer option states */
+.answer-option {
+  border: 1.5px solid var(--color-cream-300);
+  background-color: #fff;
+  border-radius: 12px;
+  transition: border-color 100ms ease, background-color 100ms ease;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+}
+.answer-option:hover:not(.answer-selected) {
+  border-color: var(--color-forest-400);
+  background-color: var(--color-forest-50);
+}
+.answer-selected {
+  border-color: var(--color-forest-700);
+  background-color: var(--color-forest-50);
+}
+.answer-label {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-cream-300);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  flex-shrink: 0;
+  color: var(--color-forest-600);
+  transition: border-color 100ms ease, background-color 100ms ease, color 100ms ease;
+}
+.answer-label-selected {
+  border-color: var(--color-forest-800);
+  background-color: var(--color-forest-800);
+  color: #fff;
+}
+
+/* Modal backdrop */
+.modal-backdrop {
+  background: rgba(8, 37, 22, 0.55);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
 }
