@@ -1,6 +1,7 @@
 import { db } from '@/lib/db'
 import { logger } from '@/lib/logger'
-import type { QuestionResponse, Section } from '@/generated/prisma/client'
+import { Prisma } from '@/generated/prisma/client'
+import type { QuestionResponse } from '@/generated/prisma/client'
 
 export interface UpsertAnswerParams {
   sessionId: string
@@ -12,88 +13,65 @@ export interface UpsertAnswerParams {
 }
 
 /**
- * Upsert a student's answer for a question within an active session.
+ * Save a student's answer for a question within an active session.
  *
  * Idempotent — calling this multiple times with the same data is safe.
- * isCorrect is intentionally NOT set here; the results worker computes it
- * after section submission.
+ * isCorrect is intentionally NOT set here; computed after section submission.
+ *
+ * Optimized to 2 DB queries:
+ *   1. findFirst session + verify ownership via user relation
+ *   2. update QuestionResponse directly (skip redundant existence check)
  */
 export async function upsertAnswer(params: UpsertAnswerParams): Promise<QuestionResponse> {
   const { sessionId, questionId, selectedAnswer, flaggedForReview, timeSpentMs, clerkId } = params
 
-  logger.info({ sessionId, questionId, clerkId }, 'Upserting answer')
-
-  // Resolve the user
-  const user = await db.user.findUnique({ where: { clerkId } })
-  if (!user) {
-    logger.warn({ clerkId }, 'User not found when upserting answer')
-    throw new Error('Unauthorized.')
-  }
-
-  // Find the session and verify ownership
-  const session = await db.testSession.findUnique({
-    where: { id: sessionId },
-    include: {
+  // Single query: verify session ownership + find active section
+  const session = await db.testSession.findFirst({
+    where: {
+      id: sessionId,
+      user: { clerkId },
+    },
+    select: {
       sections: {
         where: { status: 'IN_PROGRESS' },
+        select: { id: true },
       },
     },
   })
 
   if (!session) {
-    logger.warn({ sessionId }, 'Session not found when upserting answer')
+    logger.warn({ sessionId, clerkId }, 'Session not found or unauthorized when saving answer')
     throw new Error('Session not found.')
   }
 
-  if (session.userId !== user.id) {
-    logger.warn({ sessionId, clerkId }, 'Unauthorized answer upsert attempt')
-    throw new Error('Unauthorized.')
-  }
-
-  // Only accept answers for the currently active (IN_PROGRESS) section
-  const activeSection = session.sections.find((s: Section) => s.status === 'IN_PROGRESS')
+  const activeSection = session.sections[0]
   if (!activeSection) {
-    logger.warn({ sessionId }, 'No active section found when upserting answer')
+    logger.warn({ sessionId }, 'No active section when saving answer')
     throw new Error('No active section. Cannot submit answer.')
   }
 
-  // Verify the question exists in this section
-  const existingResponse = await db.questionResponse.findUnique({
-    where: {
-      sectionId_questionId: {
-        sectionId: activeSection.id,
-        questionId,
+  try {
+    const response = await db.questionResponse.update({
+      where: {
+        sectionId_questionId: {
+          sectionId: activeSection.id,
+          questionId,
+        },
       },
-    },
-  })
+      data: {
+        selectedAnswer,
+        flaggedForReview,
+        timeSpentMs,
+        answeredAt: new Date(),
+      },
+    })
 
-  if (!existingResponse) {
-    logger.warn(
-      { sessionId, sectionId: activeSection.id, questionId },
-      'Question not found in active section'
-    )
-    throw new Error('Question does not belong to the active section.')
+    logger.info({ sessionId, sectionId: activeSection.id, questionId }, 'Answer saved')
+    return response
+  } catch (err) {
+    if (err instanceof Prisma.PrismaClientKnownRequestError && err.code === 'P2025') {
+      throw new Error('Question does not belong to the active section.')
+    }
+    throw err
   }
-
-  const response = await db.questionResponse.update({
-    where: {
-      sectionId_questionId: {
-        sectionId: activeSection.id,
-        questionId,
-      },
-    },
-    data: {
-      selectedAnswer,
-      flaggedForReview,
-      timeSpentMs,
-      answeredAt: new Date(),
-    },
-  })
-
-  logger.info(
-    { sessionId, sectionId: activeSection.id, questionId, responseId: response.id },
-    'Answer upserted'
-  )
-
-  return response
 }

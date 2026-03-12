@@ -12,11 +12,11 @@ function clamp(value: number, min: number, max: number): number {
 
 /**
  * Compute and store the Result for a completed session.
- * Called by the BullMQ worker — never from an API route directly.
+ * Called synchronously from submit.service after the last section is finalized.
  *
  * Steps:
  * 1. Load all sections, responses, and questions (including correctAnswer)
- * 2. Mark each QuestionResponse with isCorrect
+ * 2. Mark each QuestionResponse with isCorrect via a single batch SQL UPDATE
  * 3. Tally section scores
  * 4. Approximate SAT scaled scores
  * 5. Build skill breakdown and time analysis
@@ -33,7 +33,7 @@ export async function computeResults(sessionId: string): Promise<Result> {
         include: {
           responses: {
             include: {
-              question: true, // needs correctAnswer
+              question: true,
             },
           },
         },
@@ -46,30 +46,36 @@ export async function computeResults(sessionId: string): Promise<Result> {
     throw new Error(`Session ${sessionId} not found.`)
   }
 
-  // --- Evaluate correctness for every response ---
-  const responseUpdates: Promise<unknown>[] = []
+  // --- Evaluate correctness in-memory ---
+  const correctIds: string[] = []
+  const incorrectIds: string[] = []
 
   for (const section of session.sections) {
     for (const response of section.responses) {
       const isCorrect =
-        response.selectedAnswer !== null &&
-        response.selectedAnswer !== undefined
+        response.selectedAnswer != null
           ? response.selectedAnswer === response.question.correctAnswer
           : false
 
-      responseUpdates.push(
-        db.questionResponse.update({
-          where: { id: response.id },
-          data: { isCorrect },
-        })
-      )
-
+      if (isCorrect) {
+        correctIds.push(response.id)
+      } else {
+        incorrectIds.push(response.id)
+      }
       // Mutate in-memory so we can use the value below without another DB round-trip
       ;(response as { isCorrect: boolean | null }).isCorrect = isCorrect
     }
   }
 
-  await Promise.all(responseUpdates)
+  // 2 queries instead of N — run in parallel, no transaction needed (independent updates)
+  await Promise.all([
+    correctIds.length > 0
+      ? db.questionResponse.updateMany({ where: { id: { in: correctIds } }, data: { isCorrect: true } })
+      : Promise.resolve(),
+    incorrectIds.length > 0
+      ? db.questionResponse.updateMany({ where: { id: { in: incorrectIds } }, data: { isCorrect: false } })
+      : Promise.resolve(),
+  ])
 
   // --- Tally section-level counts ---
   const rwSection = session.sections.find((s: Section) => s.type === 'READING_WRITING')
@@ -205,7 +211,7 @@ export async function computeResults(sessionId: string): Promise<Result> {
 
 /**
  * Fetch the computed Result for a session.
- * Returns null if the worker has not yet processed the session.
+ * Returns null if scoring has not yet completed.
  */
 export async function getResult(sessionId: string, clerkId: string): Promise<Result | null> {
   logger.info({ sessionId, clerkId }, 'Fetching result')

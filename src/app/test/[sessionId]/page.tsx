@@ -134,9 +134,11 @@ export default function TestPage({ params }: { params: Promise<{ sessionId: stri
 
   const timeSpentRef = useRef<Record<string, number>>({})
   const questionStartRef = useRef<number>(Date.now())
-  const saveTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
+  const pendingSaveRef = useRef<{ questionId: string; answer: string | null; isFlagged: boolean } | null>(null)
+  const saveStatusTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
   const [submitting, setSubmitting] = useState(false)
   const [showSubmitModal, setShowSubmitModal] = useState(false)
+  const [saveStatus, setSaveStatus] = useState<'idle' | 'saving' | 'saved'>('idle')
 
   // Load session
   useEffect(() => {
@@ -156,35 +158,74 @@ export default function TestPage({ params }: { params: Promise<{ sessionId: stri
     void load()
   }, [sessionId])
 
-  // Poll for results when submitted
+  // Poll for results when submitted — bounded to 30s to avoid infinite loop
   useEffect(() => {
     if (state.phase !== 'SUBMITTED') return
+    let attempts = 0
+    const MAX_ATTEMPTS = 30
     const poll = setInterval(async () => {
+      attempts++
       try {
         const res = await fetch(`/api/sessions/${sessionId}/results`)
         const json = (await res.json()) as ApiResponse<unknown>
         if (!('error' in json) && json.data !== null) {
           clearInterval(poll)
           router.push(`/test/${sessionId}/results`)
+          return
         }
       } catch { /* keep polling */ }
-    }, 2000)
+      if (attempts >= MAX_ATTEMPTS) {
+        clearInterval(poll)
+        dispatch({ type: 'SET_ERROR', error: 'Scoring is taking longer than expected. Please refresh the page.' })
+      }
+    }, 1000)
     return () => clearInterval(poll)
   }, [state.phase, sessionId, router])
 
-  const scheduleSave = useCallback(
+  const markSaved = useCallback(() => {
+    setSaveStatus('saved')
+    if (saveStatusTimerRef.current) clearTimeout(saveStatusTimerRef.current)
+    saveStatusTimerRef.current = setTimeout(() => setSaveStatus('idle'), 1500)
+  }, [])
+
+  // Flush the pending save for the current question (called on navigation and submit)
+  const flushSave = useCallback(async () => {
+    const pending = pendingSaveRef.current
+    if (!pending) return
+    pendingSaveRef.current = null
+    const timeSpentMs = timeSpentRef.current[pending.questionId] ?? 0
+    setSaveStatus('saving')
+    try {
+      await fetch(`/api/sessions/${sessionId}/answers`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          questionId: pending.questionId,
+          selectedAnswer: pending.answer,
+          flaggedForReview: pending.isFlagged,
+          timeSpentMs,
+        }),
+      })
+      markSaved()
+    } catch {
+      setSaveStatus('idle')
+    }
+  }, [sessionId, markSaved])
+
+  // Immediate save — used for flag toggles
+  const saveAnswer = useCallback(
     (questionId: string, answer: string | null, isFlagged: boolean) => {
-      if (saveTimerRef.current) clearTimeout(saveTimerRef.current)
-      saveTimerRef.current = setTimeout(() => {
-        const timeSpentMs = timeSpentRef.current[questionId] ?? 0
-        fetch(`/api/sessions/${sessionId}/answers`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ questionId, selectedAnswer: answer, flaggedForReview: isFlagged, timeSpentMs }),
-        }).catch(() => {})
-      }, 500)
+      const timeSpentMs = timeSpentRef.current[questionId] ?? 0
+      setSaveStatus('saving')
+      fetch(`/api/sessions/${sessionId}/answers`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ questionId, selectedAnswer: answer, flaggedForReview: isFlagged, timeSpentMs }),
+      })
+        .then(markSaved)
+        .catch(() => setSaveStatus('idle'))
     },
-    [sessionId]
+    [sessionId, markSaved]
   )
 
   const recordTimeAndNavigate = useCallback(
@@ -195,26 +236,29 @@ export default function TestPage({ params }: { params: Promise<{ sessionId: stri
           (timeSpentRef.current[currentResponse.questionId] ?? 0) + elapsed
       }
       questionStartRef.current = Date.now()
+      void flushSave() // save current question's answer before leaving
       dispatch({ type: 'NAVIGATE', index: nextIndex })
     },
-    []
+    [flushSave]
   )
 
   const handleSelectAnswer = useCallback(
     (questionId: string, label: string) => {
       dispatch({ type: 'SELECT_ANSWER', questionId, answer: label })
-      scheduleSave(questionId, label, state.flagged[questionId] ?? false)
+      // Mark dirty — will be flushed on navigation or submit
+      pendingSaveRef.current = { questionId, answer: label, isFlagged: state.flagged[questionId] ?? false }
     },
-    [scheduleSave, state.flagged]
+    [state.flagged]
   )
 
   const handleToggleFlag = useCallback(
     (questionId: string, currentAnswer: string | null) => {
       const nextFlagged = !(state.flagged[questionId] ?? false)
       dispatch({ type: 'TOGGLE_FLAG', questionId })
-      scheduleSave(questionId, currentAnswer, nextFlagged)
+      pendingSaveRef.current = null // immediate save below supersedes pending
+      saveAnswer(questionId, currentAnswer, nextFlagged)
     },
-    [scheduleSave, state.flagged]
+    [saveAnswer, state.flagged]
   )
 
   const handleStartSection = useCallback(async () => {
@@ -242,10 +286,8 @@ export default function TestPage({ params }: { params: Promise<{ sessionId: stri
       setSubmitting(true)
       setShowSubmitModal(false)
 
-      if (saveTimerRef.current) {
-        clearTimeout(saveTimerRef.current)
-        saveTimerRef.current = null
-      }
+      // Ensure the last answer is persisted before the section is finalized
+      await flushSave()
 
       try {
         const res = await fetch(`/api/sessions/${sessionId}/submit`, {
@@ -265,7 +307,7 @@ export default function TestPage({ params }: { params: Promise<{ sessionId: stri
         setSubmitting(false)
       }
     },
-    [sessionId, state.currentSectionIndex, submitting]
+    [sessionId, state.currentSectionIndex, submitting, flushSave]
   )
 
   const handleTimerExpire = useCallback(() => {
@@ -496,7 +538,21 @@ export default function TestPage({ params }: { params: Promise<{ sessionId: stri
 
       {/* Bottom nav */}
       <div className="fixed bottom-0 left-0 right-0 border-t border-cream-200 bg-white/95 backdrop-blur-md">
-        <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-6 py-4">
+        <div className="relative mx-auto flex max-w-5xl items-center justify-between gap-4 px-6 py-4">
+          {/* Save status — centered, unobtrusive */}
+          <div className={`pointer-events-none absolute left-1/2 -translate-x-1/2 flex items-center gap-1.5 text-xs transition-opacity duration-300 ${saveStatus === 'idle' ? 'opacity-0' : 'opacity-100'}`}>
+            {saveStatus === 'saving' ? (
+              <>
+                <div className="h-1.5 w-1.5 animate-pulse rounded-full bg-forest-400" />
+                <span className="text-forest-400">Saving…</span>
+              </>
+            ) : (
+              <>
+                <div className="h-1.5 w-1.5 rounded-full bg-lime-500" />
+                <span className="text-forest-500">Saved</span>
+              </>
+            )}
+          </div>
           {/* Left */}
           <div className="flex items-center gap-2">
             <Button

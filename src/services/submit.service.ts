@@ -1,6 +1,5 @@
 import { db } from '@/lib/db'
 import { logger } from '@/lib/logger'
-import { resultsQueue } from '@/lib/queue'
 import { computeResults } from '@/services/results.service'
 import type { Section, Prisma } from '@/generated/prisma/client'
 
@@ -107,16 +106,13 @@ export async function submitSection(
   )
 
   if (isLastSection) {
-    if (resultsQueue) {
-      await resultsQueue.add('compute', { sessionId })
-      logger.info({ sessionId }, 'Results job enqueued')
-    } else {
-      // Redis not configured — compute synchronously (dev-only fallback)
-      logger.warn(
-        { sessionId },
-        'Redis unavailable — computing results synchronously (dev-only behavior)'
-      )
+    try {
       await computeResults(sessionId)
+      logger.info({ sessionId }, 'Results computed')
+    } catch (err) {
+      // Don't fail the submit if scoring errors — student's answers are saved.
+      // The results poll will time out gracefully and show an error message.
+      logger.error({ sessionId, err }, 'Failed to compute results after submit')
     }
   }
 
@@ -184,12 +180,11 @@ export async function submitSectionInternal(params: {
   logger.info({ sessionId, sectionIndex, newSectionStatus, isLastSection }, 'Section finalized by worker')
 
   if (isLastSection) {
-    if (resultsQueue) {
-      await resultsQueue.add('compute', { sessionId })
-      logger.info({ sessionId }, 'Results job enqueued by worker')
-    } else {
-      logger.warn({ sessionId }, 'Redis unavailable — computing results synchronously (dev-only behavior)')
+    try {
       await computeResults(sessionId)
+      logger.info({ sessionId }, 'Results computed by worker')
+    } catch (err) {
+      logger.error({ sessionId, err }, 'Failed to compute results in worker submit')
     }
   }
 
